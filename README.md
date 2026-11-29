@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/Striver-vortex16-1e1e2e?style=flat-square&logo=github&logoColor=A6FF16" />
   </a>
   <a href="https://learn.microsoft.com/en-us/users/vikashgupta-2129/">
-    <img src="https://img.shields.io/badge/Microsoft%20Learn-vikashgupta--2129-1e1e2e?style=flat-square&logo=microsoft&logoColor=0078D4" />
+    <img src="https://img.shields.io/badge/Microsoft%20Learn-DevOps-1e1e2e?style=flat-square&logo=microsoft&logoColor=0078D4" />
   </a>
   <img src="https://img.shields.io/badge/Location-Kolkata%2C%20IN-1e1e2e?style=flat-square&logo=googlemaps&logoColor=f38ba8" />
 </p>
