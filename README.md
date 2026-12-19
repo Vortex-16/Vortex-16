@@ -73,9 +73,9 @@
 | :--- | :--- | :--- |
 | [**DevTrack**](https://devtrack-pwkj.onrender.com/) | Developer analytics engine tracking repository velocity, stale branches, and engineering habits. | `React` `Node.js` `Firebase` `GitHub API` |
 | [**VAni**](https://github.com/Vortex-16/VAni/releases/download/v1.0.0/VAni.apk) | Voice-first healthcare companion with prescription OCR, automated reminders, and multilingual triage. | `React Native` `Expo` `Node.js` `PostgreSQL` `Gemini` |
-| [**Arynox LLM**](https://Arynox-llm.onrender.com) | Contextual Socratic RAG tutor for computer science students with document chunking & vector retrieval. | `React` `Groq` `ChromaDB` `LangChain` |
-| [**NewsAI**](https://ktj-ass-4.vercel.app/) | Real-time news pipeline delivering instant, structured summaries using automated LLM ingestion. | `React` `Node.js` `MongoDB` `JWT` `Gemini` |
+| [**RailSathi**](https://railsathi-two.vercel.app/) | Offline-first railway companion connecting commuters and local vendors with coach-based ordering, RBAC, and station updates. | `Kotlin` `Jetpack Compose` `Room` `Node.js` `TypeScript` `PostgreSQL` `JWT` |
 | [**Punarchakra**](https://punarchakra.vercel.app) | Circular economy e-waste logistics platform incentivizing sustainable electronics recycling. | `Next.js` `TypeScript` `Leaflet` |
+| [**Arynox LLM**](https://Arynox-llm.onrender.com) | Contextual Socratic RAG tutor for computer science students with document chunking & vector retrieval. | `React` `Groq` `ChromaDB` `LangChain` |
 
 </div>
 
